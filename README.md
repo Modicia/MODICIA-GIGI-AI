@@ -44,3 +44,12 @@ This software is proprietary and closed-source. Unauthorized copying, reverse en
 
 * **Official Website:** [modiciaos.cloud](https://www.modiciaos.cloud)
 * **Developer:** Marco M. Mariani
+<img width="1920" height="1032" alt="01" src="https://github.com/user-attachments/assets/ea2a13db-75ce-4dba-8e00-22d3c72261bc" />
+<img width="1920" height="1032" alt="2" src="https://github.com/user-attachments/assets/deebf906-5776-4a52-9f4a-906e0369f663" />
+<img width="1920" height="1032" alt="3" src="https://github.com/user-attachments/assets/2e610d66-4dfb-4659-8524-ad81a199693b" />
+<img width="1913" height="1032" alt="4" src="https://github.com/user-attachments/assets/f71c48f9-2993-4133-9020-27ad2adbb287" />
+<img width="1913" height="1032" alt="5" src="https://github.com/user-attachments/assets/eb2a736f-4280-4025-a04e-c916cf237f0d" />
+
+
+
+

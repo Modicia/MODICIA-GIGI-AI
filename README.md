@@ -2,7 +2,7 @@
 
 **Standalone Local AI Image & Video Generator for Windows 11**  
 Developed by **Marco M. Mariani** — *Modicia Company / MODICIA O.S.*
-
+https://youtu.be/rGxQY-HdASU
 ---
 
 ## Overview

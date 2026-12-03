@@ -3,7 +3,7 @@
 **Standalone Local AI Image & Video Generator for Windows 11**  
 Developed by **Marco M. Mariani** — *Modicia Company / MODICIA O.S.*
 ---
-
+[![Watch GIGI AI Showcase on YouTube](https://img.youtube.com/vi/rGxQY-HdASU/hqdefault.jpg)](https://www.youtube.com/watch?v=rGxQY-HdASU)
 ## Overview
 
 **GIGI AI MODICIA** is a native, standalone desktop application for **Windows 11** engineered to run local Artificial Intelligence models for image and video synthesis directly on your hardware—with **zero cloud dependency, zero telemetry, and complete privacy**.
